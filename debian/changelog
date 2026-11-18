@@ -1,3 +1,9 @@
+nvidia-graphics-drivers-620 (620.73.04-0lastique0) resolute; urgency=medium
+
+  * Updated to the new driver release.
+
+ -- Andrey Semashev <andrey.semashev@gmail.com>  Wed, 18 Nov 2026 23:06:17 +0300
+
 nvidia-graphics-drivers-620 (620.70.06-0lastique0) resolute; urgency=medium
 
   * Updated to the new driver release.
