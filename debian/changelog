@@ -1,0 +1,5 @@
+nvidia-graphics-drivers-621 (621.73.03-0lastique0) resolute; urgency=medium
+
+  * Updated to the new driver release.
+
+ -- Andrey Semashev <andrey.semashev@gmail.com>  Sat, 05 Dec 2026 14:21:32 +0300
