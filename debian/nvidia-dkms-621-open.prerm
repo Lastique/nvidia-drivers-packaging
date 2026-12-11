@@ -7,7 +7,7 @@
 
 
 PACKAGE_NAME=nvidia
-CVERSION=621.73.03
+CVERSION=621.73.04
 CVERSION=${CVERSION#*really.}
 
 remove_dkms_module() {
